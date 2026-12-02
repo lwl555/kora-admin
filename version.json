@@ -1,0 +1,6 @@
+{
+  "version": "2.5.5",
+  "notes": "Kora 2.5.5 独立版本：\n· 品牌与环境变量全面切换为 Kora\n· 云函数切换到 kora-* 独立入口\n· 内置 Agent 实验模式（默认关闭、默认 DRY-RUN）\n· 更新检查指向 kora-admin/version.json\n\n装新版前请先关闭正在运行的 Kora，直接覆盖安装。",
+  "mandatory": false,
+  "url": ""
+}
